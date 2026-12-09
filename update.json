@@ -1,10 +1,10 @@
 {
-  "version": "30.2.27",
+  "version": "30.2.28",
   "release_url": "https://github.com/mdekruif/emep-engineering-suite/releases/latest",
-  "download_url": "https://github.com/mdekruif/emep-engineering-suite-updates/releases/download/v30.2.27/EMEP_Engineering_Suite_Setup.exe",
-  "sha256": "43d80d34dd80133b408d684e09f8b9668829ea3a475c86c080101de0d67a5360",
-  "size_bytes": 12058832,
+  "download_url": "https://github.com/mdekruif/emep-engineering-suite-updates/releases/download/v30.2.28/EMEP_Engineering_Suite_Setup.exe",
+  "sha256": "fc8329df2c39582017c60471aa278796bc67c03589ad62252a17ae39ad740783",
+  "size_bytes": 12058928,
   "required": false,
-  "published_at": "2026-12-08",
+  "published_at": "2026-12-09",
   "notes": "Drilling Intelligence: PH laterals are Parkman by the company well-name rule without a second formation click; slide sheets are operation-state truth; one-card-one-decision Review tab with thumbs up / down / edit / skip; MSE issues list with confirmable torque units and bit diameters; display-only smashed Parkman lateral pane; context strip with archive BHA and survey geometry; every watch channel shown present, missing, or not checked."
 }
